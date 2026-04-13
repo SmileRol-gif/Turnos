@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Monitor de Turnos</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Pantalla de Sala de Espera</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Generar Ticket</a></li>
+                    <li class="nav-item"><a class="nav-link" href="operador.html">Operador</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="monitor.html">Monitor</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid px-4">
+        <div class="row">
+            
+            <div class="col-md-4">
+                <h2 class="text-center mb-4 text-muted">Siguientes Turnos</h2>
+                <div class="card shadow-sm mb-3">
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item display-6 py-3">C001</li>
+                        <li class="list-group-item display-6 py-3">E001</li>
+                        <li class="list-group-item display-6 py-3">C002</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <h2 class="text-center mb-4 text-primary">Pase a ventanilla</h2>
+                
+                <div class="card text-bg-primary shadow mb-4 border-0">
+                    <div class="card-body text-center py-5">
+                        <div class="row align-items-center">
+                            <div class="col-6">
+                                <h5 class="text-light text-uppercase">Folio</h5>
+                                <h1 class="display-1 fw-bold">C001</h1>
+                            </div>
+                            <div class="col-6" style="border-left: 2px solid rgba(255,255,255,0.3);">
+                                <h5 class="text-light text-uppercase">Módulo</h5>
+                                <h1 class="display-1 fw-bold">C1</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row text-center">
+                    <div class="col-6">
+                        <div class="card shadow-sm bg-white">
+                            <div class="card-body">
+                                <h3>C002 <span class="text-muted fs-5">-> Módulo C3</span></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="card shadow-sm bg-white">
+                            <div class="card-body">
+                                <h3>E001 <span class="text-muted fs-5">-> Módulo E1</span></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
